@@ -24,7 +24,7 @@ description = "Hierarchical datasets for Python"
 # Keep Python versions in sync with
 # `classifiers` below,
 # `min_python_version` in `setup.py`.
-requires-python = ">=3.11"
+requires-python = ">=3.12"
 license = "BSD-3-Clause"
 license-files = [
     "LICENSE.txt",
@@ -121,7 +121,7 @@ tables = [ "*.dll", "*.so*", "*.dylib" ]
 [tool.cibuildwheel]
 skip = "*-musllinux_*"
 archs = "native"
-build = "cp311-* cp314t-* cp315t-*"
+build = "cp312-* cp314t-* cp315t-*"
 build-verbosity = 1
 test-sources = ["tests"]
 test-command = [

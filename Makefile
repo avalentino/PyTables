@@ -135,4 +135,4 @@ ANNOUNCE.txt: ANNOUNCE.txt.in $(TARGET)/__init__.py
 
 %.txt: %.in
 	# pip-compile -U --allow-unsafe --generate-hashes --strip-extras $<
-	uv pip compile --universal --python-version 3.11 -U --allow-unsafe --generate-hashes --strip-extras -o $@ $<
+	uv pip compile --universal --python-version 3.12 -U --allow-unsafe --generate-hashes --strip-extras -o $@ $<

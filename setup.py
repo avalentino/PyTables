@@ -26,8 +26,8 @@ from setuptools.command.build_ext import build_ext
 # The name for the pkg-config utility
 PKG_CONFIG = "pkg-config"
 COPY_DLLS = bool(os.environ.get("COPY_DLLS", "FALSE") == "TRUE")
-PY_LIMITED_API_HEX = "0x30B0000"  # 3.11
-PY_LIMITED_API_TAG = "cp311"
+PY_LIMITED_API_HEX = "0x30C0000"  # 3.12
+PY_LIMITED_API_TAG = "cp312"
 
 
 # Some functions for showing errors and warnings.
